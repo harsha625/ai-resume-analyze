@@ -1,0 +1,43 @@
+# Python cache and environment
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# Virtual environments
+*.env
+.env
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# SQLite and uploads
+*.db
+analysis_history.db
+resumes/
+
+# Logs
+*.log
+
+# Python bytecode
+*.pyc

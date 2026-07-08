@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Analysis History</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+<div class="page-shell">
+    <header class="site-header animate-slide">
+        <div class="brand">
+            <span class="brand-highlight">AI</span> Resume Analyzer
+        </div>
+        <nav>
+            <a class="nav-link" href="{{ url_for('home') }}">Analyze</a>
+            <a class="nav-link active" href="{{ url_for('history_view') }}">History</a>
+        </nav>
+        <button id="theme-toggle" class="theme-toggle" type="button" title="Toggle dark/light mode (Ctrl+M)">Dark mode</button>
+    </header>
+
+    <main class="history-main animate-fade">
+        <section class="history-hero card">
+            <div>
+                <p class="eyebrow">Saved resume evaluations</p>
+                <h1>Review your past reports and export any evaluation.</h1>
+                <p class="hero-text">This page shows the latest resume analyses stored in your SQLite history. Click PDF to download a complete report.</p>
+                <div class="share-row">
+                    <span>Share this website:</span>
+                    <button id="copy-link" class="secondary-button" type="button">Copy page link</button>
+                </div>
+            </div>
+            <a class="primary-button" href="{{ url_for('home') }}">Analyze another resume</a>
+        </section>
+
+        <section class="history-card card">
+            {% if history %}
+            <div class="table-wrapper">
+                <table class="history-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>File</th>
+                            <th>Score</th>
+                            <th>Date</th>
+                            <th>Download</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for item in history %}
+                        <tr>
+                            <td>{{ item.id }}</td>
+                            <td>{{ item.file_name }}</td>
+                            <td>{{ item.score }}%</td>
+                            <td>{{ item.created_at }}</td>
+                            <td><a class="button-link small" href="{{ url_for('download_report', analysis_id=item.id) }}">PDF</a></td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+            {% else %}
+            <p class="empty-state">No analyses yet. Return to the analyzer to create your first report.</p>
+            {% endif %}
+        </section>
+    </main>
+
+    <footer class="site-footer animate-fade">
+        <p>AI Resume Analyzer keeps every review accessible and shareable.</p>
+    </footer>
+</div>
+<div id="toast" class="toast">Link copied to clipboard!</div>
+<script src="{{ url_for('static', filename='theme.js') }}"></script>
+</body>
+</html>

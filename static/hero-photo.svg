@@ -1,0 +1,26 @@
+<svg width="560" height="420" viewBox="0 0 560 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="560" height="420" rx="40" fill="#E0E7FF"/>
+  <rect x="28" y="28" width="504" height="364" rx="32" fill="#FFFFFF"/>
+  <rect x="72" y="72" width="168" height="240" rx="24" fill="#EFF6FF"/>
+  <rect x="91" y="96" width="128" height="24" rx="12" fill="#2563EB"/>
+  <rect x="91" y="136" width="128" height="18" rx="9" fill="#93C5FD"/>
+  <rect x="91" y="166" width="128" height="18" rx="9" fill="#BFDBFE"/>
+  <rect x="91" y="196" width="128" height="18" rx="9" fill="#DBEAFE"/>
+  <rect x="290" y="90" width="176" height="232" rx="24" fill="#F8FAFC"/>
+  <rect x="310" y="110" width="136" height="28" rx="14" fill="#0EA5E9"/>
+  <rect x="310" y="158" width="110" height="16" rx="8" fill="#93C5FD"/>
+  <rect x="310" y="186" width="110" height="16" rx="8" fill="#BFDBFE"/>
+  <rect x="310" y="214" width="110" height="16" rx="8" fill="#DBEAFE"/>
+  <rect x="310" y="242" width="72" height="16" rx="8" fill="#C7D2FE"/>
+  <circle cx="190" cy="180" r="40" fill="#6366F1"/>
+  <circle cx="190" cy="172" r="28" fill="#EFF6FF"/>
+  <path d="M150 220C150 196.386 169.386 176 193 176H227C250.614 176 270 196.386 270 220V232H150V220Z" fill="#CBD5E1"/>
+  <path d="M175 220C175 200.908 190.908 185 210 185H225C244.092 185 260 200.908 260 220V232H175V220Z" fill="#6366F1"/>
+  <path d="M238 314C238 286.386 258.386 266 286 266H338C365.614 266 386 286.386 386 314V322H238V314Z" fill="#E0E7FF"/>
+  <path d="M260 314C260 290.691 279.691 271 303 271H321C344.309 271 364 290.691 364 314V322H260V314Z" fill="#6366F1"/>
+  <rect x="244" y="56" width="88" height="38" rx="18" fill="#A5B4FC"/>
+  <path d="M352 224L372 244L398 214" stroke="#0EA5E9" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M344 160H416" stroke="#C7D2FE" stroke-width="16" stroke-linecap="round"/>
+  <path d="M344 196H392" stroke="#C7D2FE" stroke-width="16" stroke-linecap="round"/>
+  <text x="280" y="64" text-anchor="middle" fill="#334155" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700">Student CV Upload</text>
+</svg>
